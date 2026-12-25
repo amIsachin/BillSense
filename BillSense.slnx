@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="BillSense.AI/BillSense.AI.csproj" />
+    <Project Path="BillSense.Application/BillSense.Application.csproj" />
+    <Project Path="BillSense.Domain/BillSense.Domain.csproj" />
+    <Project Path="BillSense.Infrastructure/BillSense.Infrastructure.csproj" />
+    <Project Path="BillSense.Web/BillSense.Web.csproj" />
+  </Folder>
+</Solution>

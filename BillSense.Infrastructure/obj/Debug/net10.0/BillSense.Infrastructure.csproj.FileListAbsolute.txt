@@ -1,0 +1,12 @@
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\bin\Debug\net10.0\BillSense.Infrastructure.deps.json
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\bin\Debug\net10.0\BillSense.Infrastructure.dll
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\bin\Debug\net10.0\BillSense.Infrastructure.pdb
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.AssemblyInfoInputs.cache
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.AssemblyInfo.cs
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.csproj.CoreCompileInputs.cache
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.dll
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\refint\BillSense.Infrastructure.dll
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.pdb
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\ref\BillSense.Infrastructure.dll
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSens.78557E2B.Up2Date

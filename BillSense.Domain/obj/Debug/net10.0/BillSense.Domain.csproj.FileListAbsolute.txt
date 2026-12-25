@@ -1,0 +1,12 @@
+S:\.Net\Learning\BillSense\BillSense.Domain\bin\Debug\net10.0\BillSense.Domain.deps.json
+S:\.Net\Learning\BillSense\BillSense.Domain\bin\Debug\net10.0\BillSense.Domain.dll
+S:\.Net\Learning\BillSense\BillSense.Domain\bin\Debug\net10.0\BillSense.Domain.pdb
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.GeneratedMSBuildEditorConfig.editorconfig
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.AssemblyInfoInputs.cache
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.AssemblyInfo.cs
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.csproj.CoreCompileInputs.cache
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.dll
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\refint\BillSense.Domain.dll
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSense.Domain.pdb
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\ref\BillSense.Domain.dll
+S:\.Net\Learning\BillSense\BillSense.Domain\obj\Debug\net10.0\BillSens.824EE1AA.Up2Date
