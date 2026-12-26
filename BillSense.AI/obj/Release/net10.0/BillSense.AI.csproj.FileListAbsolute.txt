@@ -1,0 +1,16 @@
+S:\.Net\Learning\BillSense\BillSense.AI\bin\Release\net10.0\BillSense.AI.deps.json
+S:\.Net\Learning\BillSense\BillSense.AI\bin\Release\net10.0\BillSense.AI.dll
+S:\.Net\Learning\BillSense\BillSense.AI\bin\Release\net10.0\BillSense.AI.pdb
+S:\.Net\Learning\BillSense\BillSense.AI\bin\Release\net10.0\BillSense.Application.dll
+S:\.Net\Learning\BillSense\BillSense.AI\bin\Release\net10.0\BillSense.Application.pdb
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.csproj.AssemblyReference.cache
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.GeneratedMSBuildEditorConfig.editorconfig
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.AssemblyInfoInputs.cache
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.AssemblyInfo.cs
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.csproj.CoreCompileInputs.cache
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.sourcelink.json
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSens.66ED9F64.Up2Date
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.dll
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\refint\BillSense.AI.dll
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\BillSense.AI.pdb
+S:\.Net\Learning\BillSense\BillSense.AI\obj\Release\net10.0\ref\BillSense.AI.dll

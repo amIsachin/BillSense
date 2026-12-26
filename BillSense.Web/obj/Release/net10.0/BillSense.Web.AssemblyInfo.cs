@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("4f917875-2e2f-42d5-a47a-859736626b46")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("BillSense.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bd47c23e7e4335177578b3a3db47b7ebc1bc726")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31c0cd2c404e6d7158dfdf6b184dd081280a72be")]
 [assembly: System.Reflection.AssemblyProductAttribute("BillSense.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BillSense.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

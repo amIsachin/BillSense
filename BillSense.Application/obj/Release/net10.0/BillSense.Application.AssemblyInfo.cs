@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BillSense.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bd47c23e7e4335177578b3a3db47b7ebc1bc726")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31c0cd2c404e6d7158dfdf6b184dd081280a72be")]
 [assembly: System.Reflection.AssemblyProductAttribute("BillSense.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BillSense.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
