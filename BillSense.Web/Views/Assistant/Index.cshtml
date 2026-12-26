@@ -1,8 +1,21 @@
-﻿<h2>BillSense Assistant</h2>
+﻿@model List<BillSense.Application.Chat.ChatTurn>
+
+@{
+    ViewData["Title"] = "AI Assistant";
+}
+
+@foreach (var turn in Model)
+{
+    <div class="card mb-2 @(turn.Role == "user" ? "ms-5 bg-primary text-white" : "me-5")">
+        <div class="card-body" style="white-space: pre-wrap">@turn.Text</div>
+    </div>
+}
 
 <form asp-action="Index" method="post">
-    <input name="question" class="form-control" maxlength="500" placeholder="Ask something" />
-    <button type="submit" class="btn btn-primary mt-2">Ask</button>
+    <input name="question" class="form-control" maxlength="500" placeholder="Ask something" required />
+    <button type="submit" class="btn btn-primary mt-2">Send</button>
 </form>
 
-<p class="mt-3" style="white-space: pre-wrap">@ViewBag.Answer</p>
+<form asp-action="Clear" method="post">
+    <button type="submit" class="btn btn-link px-0">Clear chat</button>
+</form>

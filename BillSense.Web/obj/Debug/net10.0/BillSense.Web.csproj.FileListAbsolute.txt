@@ -53,7 +53,6 @@ S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\scopedcss\Views\Share
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\scopedcss\bundle\BillSense.Web.styles.css
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\scopedcss\projectbundle\BillSense.Web.bundle.scp.css
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\xewko13ph3-{0}-rjdcloqhyr-rjdcloqhyr.gz
-S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\9t7kdvpzr6-{0}-hq2f3sz98e-hq2f3sz98e.gz
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\1p3am21752-{0}-1jnm5duebj-1jnm5duebj.gz
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\ufpoo5hbmv-{0}-b9sayid5wm-b9sayid5wm.gz
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\qzp6vdh9ha-{0}-61n19gt1b8-61n19gt1b8.gz
@@ -133,3 +132,4 @@ S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\refint\BillSense.Web.
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\BillSense.Web.pdb
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\BillSense.Web.genruntimeconfig.cache
 S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\ref\BillSense.Web.dll
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Debug\net10.0\compressed\9t7kdvpzr6-{0}-pren2cdjzf-pren2cdjzf.gz

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BillSense.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31c0cd2c404e6d7158dfdf6b184dd081280a72be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce6805371575e6c953404b8ae91342250745dd35")]
 [assembly: System.Reflection.AssemblyProductAttribute("BillSense.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BillSense.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,5 +2,5 @@
 
 public interface IAssistantService
 {
-    public Task<string> AskAsync(string question, CancellationToken cancellationToken = default);
+    public Task<string> AskAsync(IReadOnlyList<ChatTurn> turns, CancellationToken cancellationToken = default);
 }
