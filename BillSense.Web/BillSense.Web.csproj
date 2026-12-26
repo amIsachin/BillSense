@@ -4,6 +4,11 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>4f917875-2e2f-42d5-a47a-859736626b46</UserSecretsId>
   </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BillSense.AI\BillSense.AI.csproj" />
+  </ItemGroup>
 
 </Project>

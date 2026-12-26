@@ -6,11 +6,24 @@
     <title>@ViewData["Title"] - BillSense.Web</title>
     <script type="importmap"></script>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/BillSense.Web.styles.css" asp-append-version="true" />
+    @* <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/BillSense.Web.styles.css" asp-append-version="true" /> *@
+    <link rel="stylesheet" href="~/css/dashboard.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">BillSense</div>
+            <a asp-controller="Dashboard" asp-action="Index">Dashboard</a>
+            <a asp-controller="Assistant" asp-action="Index">AI Assistant</a>
+        </aside>
+        <div class="content">
+            <header class="topbar">@ViewData["Title"]</header>
+            <main class="p-4">@RenderBody()</main>
+        </div>
+    </div>
+
+    @* <header>
         <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
             <div class="container-fluid">
                 <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">BillSense.Web</a>
@@ -41,7 +54,8 @@
         <div class="container">
             &copy; 2026 - BillSense.Web - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
         </div>
-    </footer>
+    </footer> *@
+
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>

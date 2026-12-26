@@ -5,6 +5,7 @@ S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.AssemblyInfoInputs.cache
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.AssemblyInfo.cs
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.csproj.CoreCompileInputs.cache
+S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.sourcelink.json
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.dll
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\refint\BillSense.Infrastructure.dll
 S:\.Net\Learning\BillSense\BillSense.Infrastructure\obj\Debug\net10.0\BillSense.Infrastructure.pdb

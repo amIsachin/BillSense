@@ -1,7 +1,11 @@
+using BillSense.AI.DependencyInjection;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddAI(builder.Configuration);
 
 var app = builder.Build();
 

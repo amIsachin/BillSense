@@ -1,0 +1,7 @@
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\BillSense.Web.exe
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\appsettings.json
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\BillSense.Web.dll
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\BillSense.Web.deps.json
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\BillSense.Web.runtimeconfig.json
+S:\.Net\Learning\BillSense\BillSense.Web\obj\Release\net10.0\PubTmp\Out\BillSense.Web.pdb
