@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "S:\\.Net\\Learning\\BillSense\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|s:\\.net\\learning\\billsense\\billsense.web\\controllers\\assistantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|solutionrelative:billsense.web\\controllers\\assistantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|s:\\.net\\learning\\billsense\\billsense.ai\\invoices\\invoiceextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|solutionrelative:billsense.ai\\invoices\\invoiceextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|s:\\.net\\learning\\billsense\\billsense.web\\views\\assistant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|solutionrelative:billsense.web\\views\\assistant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|s:\\.net\\learning\\billsense\\billsense.web\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|solutionrelative:billsense.web\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|s:\\.net\\learning\\billsense\\billsense.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|solutionrelative:billsense.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|s:\\.net\\learning\\billsense\\billsense.web\\views\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C8CECD6-507C-2D0B-40AD-2F1F2824AE2F}|BillSense.Web\\BillSense.Web.csproj|solutionrelative:billsense.web\\views\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|s:\\.net\\learning\\billsense\\billsense.ai\\chat\\assistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|solutionrelative:billsense.ai\\chat\\assistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|s:\\.net\\learning\\billsense\\billsense.ai\\dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B35ECE-06B4-F5DC-D3B0-75271228C915}|BillSense.AI\\BillSense.AI.csproj|solutionrelative:billsense.ai\\dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|s:\\.net\\learning\\billsense\\billsense.application\\chat\\iassistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|solutionrelative:billsense.application\\chat\\iassistantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|s:\\.net\\learning\\billsense\\billsense.application\\chat\\chatturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|solutionrelative:billsense.application\\chat\\chatturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|s:\\.net\\learning\\billsense\\billsense.application\\invoices\\iinvoiceextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C3F04B-5F69-D697-2B39-7E157809FA90}|BillSense.Application\\BillSense.Application.csproj|solutionrelative:billsense.application\\invoices\\iinvoiceextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,89 +30,75 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Views\\Assistant\\Index.cshtml",
-              "RelativeDocumentMoniker": "BillSense.Web\\Views\\Assistant\\Index.cshtml",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Views\\Assistant\\Index.cshtml",
-              "RelativeToolTip": "BillSense.Web\\Views\\Assistant\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-26T11:45:04.784Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AssistantController.cs",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Controllers\\AssistantController.cs",
-              "RelativeDocumentMoniker": "BillSense.Web\\Controllers\\AssistantController.cs",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Controllers\\AssistantController.cs",
-              "RelativeToolTip": "BillSense.Web\\Controllers\\AssistantController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwBgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T11:38:50.79Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Program.cs",
-              "RelativeDocumentMoniker": "BillSense.Web\\Program.cs",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Program.cs",
-              "RelativeToolTip": "BillSense.Web\\Program.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Views\\Invoice\\Index.cshtml",
+              "RelativeDocumentMoniker": "BillSense.Web\\Views\\Invoice\\Index.cshtml",
+              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Views\\Invoice\\Index.cshtml",
+              "RelativeToolTip": "BillSense.Web\\Views\\Invoice\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-27T06:58:42.314Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "BillSense.Web\\Controllers\\InvoiceController.cs",
+              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Web\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "BillSense.Web\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvzoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T11:37:46.218Z",
+              "WhenOpened": "2026-12-27T06:56:48.358Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "AssistantService.cs",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\Chat\\AssistantService.cs",
-              "RelativeDocumentMoniker": "BillSense.AI\\Chat\\AssistantService.cs",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\Chat\\AssistantService.cs",
-              "RelativeToolTip": "BillSense.AI\\Chat\\AssistantService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABhAAAAAAAAAA==",
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "BillSense.AI\\DependencyInjection\\DependencyInjection.cs",
+              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeToolTip": "BillSense.AI\\DependencyInjection\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAACsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T11:34:28.888Z",
+              "WhenOpened": "2026-12-27T06:49:14.621Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceExtractor.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\Invoices\\InvoiceExtractor.cs",
+              "RelativeDocumentMoniker": "BillSense.AI\\Invoices\\InvoiceExtractor.cs",
+              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.AI\\Invoices\\InvoiceExtractor.cs",
+              "RelativeToolTip": "BillSense.AI\\Invoices\\InvoiceExtractor.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T06:36:03.037Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "IAssistantService.cs",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Chat\\IAssistantService.cs",
-              "RelativeDocumentMoniker": "BillSense.Application\\Chat\\IAssistantService.cs",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Chat\\IAssistantService.cs",
-              "RelativeToolTip": "BillSense.Application\\Chat\\IAssistantService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Title": "IInvoiceExtractor.cs",
+              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Invoices\\IInvoiceExtractor.cs",
+              "RelativeDocumentMoniker": "BillSense.Application\\Invoices\\IInvoiceExtractor.cs",
+              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Invoices\\IInvoiceExtractor.cs",
+              "RelativeToolTip": "BillSense.Application\\Invoices\\IInvoiceExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T11:34:10.66Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ChatTurn.cs",
-              "DocumentMoniker": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Chat\\ChatTurn.cs",
-              "RelativeDocumentMoniker": "BillSense.Application\\Chat\\ChatTurn.cs",
-              "ToolTip": "S:\\.Net\\Learning\\BillSense\\BillSense.Application\\Chat\\ChatTurn.cs",
-              "RelativeToolTip": "BillSense.Application\\Chat\\ChatTurn.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T11:33:12.899Z",
+              "WhenOpened": "2026-12-27T06:33:32.305Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

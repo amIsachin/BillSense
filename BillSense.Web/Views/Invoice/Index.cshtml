@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Upload Invoice";
+}
+
+@* enctype is required, otherwise the file is not sent *@
+<form asp-action="Index" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" class="form-control" accept=".jpg,.jpeg,.png" required />
+    <button type="submit" class="btn btn-primary mt-2">Upload</button>
+</form>
+
+<p class="text-danger mt-2">@ViewBag.Error</p>
+
+@if (ViewBag.Preview is string preview)
+{
+    <img src="@preview" alt="Invoice preview" class="img-fluid border" style="max-height: 500px" />
+}
+
+@if (ViewBag.Invoice is BillSense.Application.Invoices.ExtractedInvoice inv)
+{
+    <table class="table table-bordered mt-3 bg-white">
+        <tr>
+            <th>Invoice number</th>
+            <td>@inv.InvoiceNumber</td>
+        </tr>
+        <tr>
+            <th>Date</th>
+            <td>@inv.InvoiceDate</td>
+        </tr>
+        <tr>
+            <th>Seller</th>
+            <td>@inv.SellerName</td>
+        </tr>
+        <tr>
+            <th>Seller GSTIN</th>
+            <td>@inv.SellerGstin</td>
+        </tr>
+        <tr>
+            <th>Buyer</th>
+            <td>@inv.BuyerName</td>
+        </tr>
+        <tr>
+            <th>Taxable amount</th>
+            <td>@inv.TaxableAmount</td>
+        </tr>
+        <tr>
+            <th>Tax</th>
+            <td>@inv.TaxAmount</td>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <td>@inv.TotalAmount</td>
+        </tr>
+    </table>
+}

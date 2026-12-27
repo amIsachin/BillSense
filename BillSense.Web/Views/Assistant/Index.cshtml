@@ -4,14 +4,17 @@
     ViewData["Title"] = "AI Assistant";
 }
 
-@foreach (var turn in Model)
-{
-    <div class="card mb-2 @(turn.Role == "user" ? "ms-5 bg-primary text-white" : "me-5")">
-        <div class="card-body" style="white-space: pre-wrap">@turn.Text</div>
-    </div>
-}
+@* Old messages, drawn by the server *@
+<div id="messages">
+    @foreach (var turn in Model)
+    {
+        <div class="card mb-2 @(turn.Role == "user" ? "ms-5 bg-primary text-white" : "me-5")">
+            <div class="card-body" style="white-space: pre-wrap">@turn.Text</div>
+        </div>
+    }
+</div>
 
-<form asp-action="Index" method="post">
+<form id="chatForm" asp-action="Index" method="post">
     <input name="question" class="form-control" maxlength="500" placeholder="Ask something" required />
     <button type="submit" class="btn btn-primary mt-2">Send</button>
 </form>
@@ -19,3 +22,65 @@
 <form asp-action="Clear" method="post">
     <button type="submit" class="btn btn-link px-0">Clear chat</button>
 </form>
+
+@section Scripts {
+    <script>
+        $(function () { // runs when the page is ready
+
+            // Adds a new message box and returns its text area.
+            function addBubble(text, css) {
+                const $body = $('<div class="card-body"></div>')
+                    .css('white-space', 'pre-wrap')
+                    .text(text); // .text() prevents HTML or script injection
+                $('<div class="card mb-2"></div>').addClass(css).append($body).appendTo('#messages');
+                return $body;
+            }
+
+            $('#chatForm').on('submit', function (e) {
+                e.preventDefault(); // don't reload the page
+
+                const $form = $(this);
+                const $button = $form.find('button');
+                const data = $form.serialize(); // question and anti-forgery token
+                const question = $form.find('[name="question"]').val();
+
+                $button.prop('disabled', true); // avoid double sending
+                addBubble(question, 'ms-5 bg-primary text-white');
+                const $reply = addBubble('', 'me-5'); // empty box for the answer
+                $form[0].reset();
+
+                const xhr = new XMLHttpRequest(); // lets us read partial data
+
+                // If the login expired, we get the login page instead of an answer.
+                function isLoginPage() {
+                    return xhr.responseURL.includes('/Account/Login');
+                }
+
+                $.ajax({
+                    url: $form.attr('action'),
+                    method: 'POST',
+                    data: data,
+                    dataType: 'text',
+                    xhr: function () {
+                        // Runs each time more text arrives.
+                        xhr.onprogress = function () {
+                            if (xhr.status === 200 && !isLoginPage()) {
+                                $reply.text(xhr.responseText);
+                            }
+                        };
+                        return xhr;
+                    }
+                })
+                .done(function (result) { // finished successfully
+                    $reply.text(isLoginPage() ? 'Please log in again.' : result);
+                })
+                .fail(function () { // error or rate limit
+                    $reply.text('Something went wrong. Please wait a minute and try again.');
+                })
+                .always(function () { // success or failure
+                    $button.prop('disabled', false);
+                });
+            });
+        });
+    </script>
+}

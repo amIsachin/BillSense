@@ -6,7 +6,7 @@ namespace BillSense.AI.Chat;
 
 internal class AssistantService(IChatCompletionService chatCompletionService) : IAssistantService
 {
-    public async Task<string> AskAsync(IReadOnlyList<ChatTurn> turns, CancellationToken cancellationToken = default)
+    public async IAsyncEnumerable<string> StreamAsync(IReadOnlyList<ChatTurn> turns, CancellationToken cancellationToken = default)
     {
         ChatHistory chatHistory = new ChatHistory("You are BillSense, a helpful invoice assistant. Keep answers short.");
         foreach (var item in turns)
@@ -26,7 +26,12 @@ internal class AssistantService(IChatCompletionService chatCompletionService) : 
             MaxTokens = 1000,
         };
 
-        var result = await chatCompletionService.GetChatMessageContentAsync(chatHistory, settings, cancellationToken: cancellationToken);
-        return result.Content ?? string.Empty;
+        await foreach (var item in chatCompletionService.GetStreamingChatMessageContentsAsync(chatHistory, settings, cancellationToken: cancellationToken))
+        {
+            if (!string.IsNullOrEmpty(item.Content))
+            {
+                yield return item.Content;
+            }
+        }
     }
 }

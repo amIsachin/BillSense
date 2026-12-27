@@ -1,6 +1,7 @@
 ﻿using BillSense.Application.Chat;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.DataProtection.KeyManagement;
+using Microsoft.AspNetCore.Http.Features;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;
 using System.Text.Json;
@@ -21,18 +22,34 @@ namespace BillSense.Web.Controllers
 
         [HttpPost]
         [EnableRateLimiting("limited")]
-        public async Task<IActionResult> Index(string question, CancellationToken cancellationToken)
+        public async Task Index(string question, CancellationToken cancellationToken)
         {
-            if (!string.IsNullOrEmpty(question))
+            if (string.IsNullOrEmpty(question))
             {
-                var turns = Load();
-                turns.Add(new ChatTurn("user", question));
-                turns.Add(new ChatTurn("assistant", await assistant.AskAsync(turns, cancellationToken)));
-                HttpContext.Session.SetString(Key, JsonSerializer.Serialize(turns));
+                return;
             }
 
-            return RedirectToAction(nameof(Index));
+            var turns = Load();
+            turns.Add(new ChatTurn("user", question));
+            Save(turns);
+
+            Response.ContentType = "text/plain; charset=utf-8";
+
+            // Don't hold the output back; send it as it arrives.
+            HttpContext.Features.Get<IHttpResponseBodyFeature>()?.DisableBuffering();
+
+            var answer = "";
+            await foreach (var chunk in assistant.StreamAsync(turns, cancellationToken))
+            {
+                answer += chunk;
+                await Response.WriteAsync(chunk, cancellationToken);
+                await Response.Body.FlushAsync(cancellationToken);
+            }
+
+            turns.Add(new ChatTurn("assistant", answer));
+            Save(turns);
         }
+
 
         [HttpPost]
         [ValidateAntiForgeryToken]
@@ -44,6 +61,9 @@ namespace BillSense.Web.Controllers
 
         private List<ChatTurn> Load() =>
             JsonSerializer.Deserialize<List<ChatTurn>>(HttpContext.Session.GetString(Key) ?? "[]")!;
+
+        private void Save(List<ChatTurn> turns) =>
+            HttpContext.Session.SetString(Key, JsonSerializer.Serialize(turns));
 
     }
 }
